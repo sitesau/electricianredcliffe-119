@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1184,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-119",
+  "project": "electrical-services-redcliffe-questions-to-ask-7d37f94f957ebb3f",
+  "parent_t1_ref": "electricianredcliffe-159",
+  "node_role": "feeder",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "electrical services redcliffe questions to ask",
+  "intended_url": "https://sitesau.github.io/electricianredcliffe-119/",
+  "tier": "T2",
+  "writeback_nonce": "568cdcc82d4a0c59",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/electrical-services-redcliffe-how-to-choose-2c1b7d76ed600e4eb63/",
+      "anchor": "this electrical services redcliffe how to choose resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
